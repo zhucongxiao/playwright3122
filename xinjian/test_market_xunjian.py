@@ -847,7 +847,7 @@ class TestMarketXunjian:
             print('页面出现报错',e)
         print('test_rwy_sy执行结束--')
 
-    # 权益广场 我的撒大苏打实打实的111122
+    # 权益广场 我的撒大苏打实打实的111122333
     @pytest.mark.skip
     def test_rwy_qigc(self,page):
         page.goto('https://wap.js.10086.cn/hyl/content/easy-use/easy-use-index', wait_until='load')
